@@ -1,0 +1,8 @@
+ipykernel
+joblib
+matplotlib
+nbconvert
+numpy
+pandas
+scikit-learn
+seaborn

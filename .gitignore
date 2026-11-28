@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+fit3d/
+fit3d_videos/
+fit3d_keypoints_framewise.csv
+fit3d_features.csv
+models/
+*.pt
